@@ -6,7 +6,7 @@
     <title>법무저작권팀 업무 포털</title>
     <style>
         body {
-            background-color: #1a233a; 
+            background-color: #1a233a;
             display: flex;
             justify-content: center;
             align-items: center;
@@ -45,6 +45,17 @@
             box-shadow: 0 5px 15px rgba(0,0,0,0.05);
         }
 
+        /* 한 줄에 두 개의 버튼을 나란히 배치 */
+        .menu-row {
+            display: flex;
+            gap: 12px;
+        }
+        .menu-row .menu-link {
+            flex: 1;
+            justify-content: flex-start;
+            text-align: left;
+        }
+
         .sub-desc {
             font-size: 12px;
             font-weight: normal;
@@ -62,6 +73,7 @@
         .schedule { background-color: #e3fafc; color: #1098ad; border-color: #99e9f2; } /* 청록 */
         .plan     { background-color: #e7f5ff; color: #1c7ed6; border-color: #a5d8ff; } /* 파랑 */
         .report   { background-color: #d0ebff; color: #1971c2; border-color: #74c0fc; } /* 스카이 */
+        .case     { background-color: #a5d8ff; color: #1864ab; border-color: #4dabf7; } /* 스카이(진함) */
         .fund     { background-color: #dbe4ff; color: #4263eb; border-color: #bac8ff; } /* 인디고 */
         .ratings  { background-color: #edf2ff; color: #3b5bdb; border-color: #91a7ff; } /* 인디고 */
 
@@ -97,10 +109,15 @@
         <span class="sub-desc">매주 수요일</span>
     </a>
 
-    <a href="https://johnwoopark-cloud.github.io/koreacopylight/" class="menu-link report" target="_blank" rel="noopener noreferrer">
-        <span>법무 저작권 뉴스</span>
-        <span class="sub-desc">매일 업데이트</span>
-    </a>
+    <!-- 저작권 뉴스 / 저작권 판결례 (한 줄에 두 버튼) -->
+    <div class="menu-row">
+        <a href="https://johnwoopark-cloud.github.io/koreacopylight/" class="menu-link report" target="_blank" rel="noopener noreferrer">
+            <span>저작권 뉴스</span>
+        </a>
+        <a href="https://copyrightcase.netlify.app/" class="menu-link case" target="_blank" rel="noopener noreferrer">
+            <span>저작권 판결례</span>
+        </a>
+    </div>
 
     <a href="https://docs.google.com/spreadsheets/d/1meK2NExpkgOWmrgT_dKzG0Wau3piZBmvUdO17AHt_3M/edit?pli=1&gid=1275595451#gid=1275595451" class="menu-link fund" target="_blank" rel="noopener noreferrer">
         <span>자금수지</span>
